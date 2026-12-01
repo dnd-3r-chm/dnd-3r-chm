@@ -10,7 +10,7 @@ $ErrorActionPreference = 'Stop'
 $Marker = 'dnd3r-feedback-entry'
 $ButtonLabel = '&#x53cd;&#x9988;&#x672c;&#x9875;&#x52d8;&#x8bef;'
 $TextEncoding936 = [Text.Encoding]::GetEncoding(936)
-$FeedbackExcludedPageRefs = @('译者名录1.1.htm')
+$FeedbackExcludedPageRefs = @('译者名录.htm')
 
 function Get-TextEncoding([byte[]]$Bytes) {
     if ($Bytes.Length -ge 3 -and $Bytes[0] -eq 239 -and $Bytes[1] -eq 187 -and $Bytes[2] -eq 191) {
