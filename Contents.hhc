@@ -2778,12 +2778,12 @@
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="挑战级数低于1的怪物">
+                          <param name="Name" value="挑战等级低于1的怪物">
                           <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\奖赏\挑战级数低于1的怪物.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="NPC的挑战级数">
+                          <param name="Name" value="NPC的挑战等级">
                           <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\奖赏\NPC的挑战级数.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
@@ -2793,7 +2793,7 @@
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="陷阱的挑战级数">
+                          <param name="Name" value="陷阱的挑战等级">
                           <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\奖赏\陷阱的挑战级数.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
@@ -2818,7 +2818,7 @@
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="非战斗遭遇的挑战级数">
+                          <param name="Name" value="非战斗遭遇的挑战等级">
                           <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\奖赏\非战斗遭遇的挑战级数.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
@@ -3313,7 +3313,7 @@
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="陷阱的挑战级数">
+                          <param name="Name" value="陷阱的挑战等级">
                           <param name="Local" value="0 核心三宝书\DMG城主指南\第三章\陷阱\设计陷阱\陷阱的挑战级数.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
@@ -5390,7 +5390,7 @@
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="喷吐攻击">
+                          <param name="Name" value="喷吐武器">
                           <param name="Local" value="0 核心三宝书\DMG城主指南\第八章\特殊能力\喷吐攻击.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
@@ -5659,17 +5659,17 @@
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="表3-19：挑战级数为1至3的陷阱">
+                      <param name="Name" value="表3-19：挑战等级为1至3的陷阱">
                       <param name="Local" value="0 核心三宝书\DMG城主指南\所有DMG表格\表3-19：挑战级数为1至3的陷阱.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="表3-20：挑战级数为4至6的陷阱">
+                      <param name="Name" value="表3-20：挑战等级为4至6的陷阱">
                       <param name="Local" value="0 核心三宝书\DMG城主指南\所有DMG表格\表3-20：挑战级数为4至6的陷阱.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="表3-21：挑战级数为7至10的陷阱">
+                      <param name="Name" value="表3-21：挑战等级为7至10的陷阱">
                       <param name="Local" value="0 核心三宝书\DMG城主指南\所有DMG表格\表3-21：挑战级数为7至10的陷阱.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
@@ -6664,7 +6664,7 @@
                               <param name="ImageNumber" value="11">
                             </OBJECT>
                             <LI><OBJECT type="text/sitemap">
-                              <param name="Name" value="恶魔的挑战级数">
+                              <param name="Name" value="恶魔的挑战等级">
                               <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\D\恶魔\恶魔的挑战级数.htm">
                               <param name="ImageNumber" value="11">
                             </OBJECT>
@@ -6791,7 +6791,7 @@
                               <param name="ImageNumber" value="11">
                             </OBJECT>
                             <LI><OBJECT type="text/sitemap">
-                              <param name="Name" value="魔鬼的挑战级数">
+                              <param name="Name" value="魔鬼的挑战等级">
                               <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\D\魔鬼\魔鬼的挑战级数.htm">
                               <param name="ImageNumber" value="11">
                             </OBJECT>
@@ -7092,7 +7092,7 @@
                           <param name="ImageNumber" value="11">
                         </OBJECT>
                         <LI><OBJECT type="text/sitemap">
-                          <param name="Name" value="吉斯扬基">
+                          <param name="Name" value="吉斯洋基">
                           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\G\吉斯扬基.htm">
                           <param name="ImageNumber" value="11">
                         </OBJECT>
@@ -8262,12 +8262,12 @@
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="套用范本与挑战级数">
+                      <param name="Name" value="套用范本与挑战等级">
                       <param name="Local" value="0 核心三宝书\MM怪物图鉴\第四章：改造动物\套用范本与挑战级数-4.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="提升职业等级与调整挑战级数">
+                      <param name="Name" value="提升职业等级与调整挑战等级">
                       <param name="Local" value="0 核心三宝书\MM怪物图鉴\第四章：改造动物\提升职业等级与调整挑战级数-5.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
@@ -8279,7 +8279,7 @@
                 </OBJECT>
       <UL>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="预估挑战级数">
+                      <param name="Name" value="预估挑战等级">
                       <param name="Local" value="0 核心三宝书\MM怪物图鉴\第五章：制作怪物\预估挑战级数-2.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
@@ -8304,12 +8304,12 @@
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="挑战级数">
+                      <param name="Name" value="挑战等级">
                       <param name="Local" value="0 核心三宝书\MM怪物图鉴\第五章：制作怪物\挑战级数-7.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
                     <LI><OBJECT type="text/sitemap">
-                      <param name="Name" value="怪物功能定位与挑战级数">
+                      <param name="Name" value="怪物功能定位与挑战等级">
                       <param name="Local" value="0 核心三宝书\MM怪物图鉴\第五章：制作怪物\怪物功能定位与挑战级数-8.htm">
                       <param name="ImageNumber" value="11">
                     </OBJECT>
