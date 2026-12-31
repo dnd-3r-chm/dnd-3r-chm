@@ -412,7 +412,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="[DotU] 卓尔/黑暗精灵">
+          <param name="Name" value="[DotU] 卓尔">
           <param name="Local" value="6 种族书\DotU幽域卓尔\附录.html">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -1794,13 +1794,13 @@
         </OBJECT>
       </UL>
       <LI> <OBJECT type="text/sitemap">
-        <param name="Name" value="防具">
+        <param name="Name" value="盔甲">
         <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\防具.htm">
         <param name="ImageNumber" value="3">
       </OBJECT>
       <UL>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="防具描述">
+          <param name="Name" value="盔甲描述">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\防具详述.htm">
           <param name="ImageNumber" value="21">
         </OBJECT>
@@ -2700,7 +2700,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="防具与负重量">
+          <param name="Name" value="盔甲与负重量">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\更多移动规则\防具与负重量.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -3572,7 +3572,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="制作机关陷阱的“手艺”">
+          <param name="Name" value="制作机关陷阱的“工艺”">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第三章\陷阱\设计陷阱\制作机关陷阱的“手艺”.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -4642,7 +4642,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="暗黑卫士">
+          <param name="Name" value="黑卫">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第六章\暗黑卫士.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -4923,7 +4923,7 @@
         </OBJECT>
       </UL>
       <LI> <OBJECT type="text/sitemap">
-        <param name="Name" value="防具">
+        <param name="Name" value="盔甲">
         <param name="Local" value="0 核心三宝书\DMG城主指南\第七章\防具.htm">
         <param name="ImageNumber" value="3">
       </OBJECT>
@@ -5430,7 +5430,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="制造魔法防具">
+          <param name="Name" value="制造魔法盔甲">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第七章\制造魔法防具.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -5594,7 +5594,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="灵体">
+          <param name="Name" value="灵化状态">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第八章\特殊能力\灵体.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -5659,7 +5659,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="属性值减免">
+          <param name="Name" value="属性丧失">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第八章\特殊能力\属性值减免.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -5674,7 +5674,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="虚体能力">
+          <param name="Name" value="虚化状态">
           <param name="Local" value="0 核心三宝书\DMG城主指南\第八章\特殊能力\虚体能力.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -6244,7 +6244,7 @@
         <param name="ImageNumber" value="11">
       </OBJECT>
       <LI> <OBJECT type="text/sitemap">
-        <param name="Name" value="表6-6：暗黑卫士">
+        <param name="Name" value="表6-6：黑卫">
         <param name="Local" value="0 核心三宝书\DMG城主指南\所有DMG表格\表6-6：暗黑卫士.htm">
         <param name="ImageNumber" value="11">
       </OBJECT>
@@ -7348,7 +7348,7 @@
       </OBJECT>
       <UL>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="爱莅天族">
+          <param name="Name" value="爱剌天族">
           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\E\爱莅天族.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -7473,7 +7473,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="吉斯泽莱">
+          <param name="Name" value="吉斯泽莱人">
           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\G\吉斯泽莱.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -7689,7 +7689,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="魔造仆役">
+          <param name="Name" value="人工生命">
           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\H\魔造仆役.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -8427,7 +8427,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="蛇人族">
+          <param name="Name" value="蛇人">
           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\Y\蛇人族.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -11531,7 +11531,7 @@
         <param name="ImageNumber" value="11">
       </OBJECT>
       <LI> <OBJECT type="text/sitemap">
-        <param name="Name" value="制造（Craft）">
+        <param name="Name" value="制造/工艺（Craft）">
         <param name="Local" value="2 万物万法万律\SpC万法大全\领域法表\domain-58.html">
         <param name="ImageNumber" value="11">
       </OBJECT>
@@ -11891,7 +11891,7 @@
       <param name="ImageNumber" value="11">
     </OBJECT>
     <LI> <OBJECT type="text/sitemap">
-      <param name="Name" value="防具（Armor）">
+      <param name="Name" value="盔甲（Armor）">
       <param name="Local" value="2 万物万法万律\RC万律大全\规则条目\盔甲.htm">
       <param name="ImageNumber" value="11">
     </OBJECT>
@@ -15695,7 +15695,7 @@
         <param name="ImageNumber" value="11">
       </OBJECT>
       <LI> <OBJECT type="text/sitemap">
-        <param name="Name" value="防具">
+        <param name="Name" value="盔甲">
         <param name="Local" value="4 阵营和位面\PlH位面手册\5装备\防具.htm">
         <param name="ImageNumber" value="11">
       </OBJECT>
@@ -17134,7 +17134,7 @@
         <param name="ImageNumber" value="11">
       </OBJECT>
       <LI> <OBJECT type="text/sitemap">
-        <param name="Name" value="防具">
+        <param name="Name" value="盔甲">
         <param name="Local" value="5 环境和社会\Sand沙暴之书\5装备\沙暴书防具.htm">
         <param name="ImageNumber" value="11">
       </OBJECT>
@@ -17689,7 +17689,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="魔法防具">
+          <param name="Name" value="魔法盔甲">
           <param name="Local" value="5 环境和社会\Storm风暴之书\5船只装备\魔法盔甲.html">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -18499,7 +18499,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI> <OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="6 种族书\RoS石之族裔\8装备\防具.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>

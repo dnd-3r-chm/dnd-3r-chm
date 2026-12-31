@@ -1843,11 +1843,11 @@
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\武器详述.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[PHB] 防具">
+          <param name="Name" value="[PHB] 盔甲">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[PHB] 防具描述">
+          <param name="Name" value="[PHB] 盔甲描述">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\防具详述.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -4465,7 +4465,7 @@
           <param name="Local" value="2 万物万法万律\SpC万法大全\领域法表\domain-57.html">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="万法大全 — 制造（Craft）">
+          <param name="Name" value="万法大全 — 制造/工艺（Craft）">
           <param name="Local" value="2 万物万法万律\SpC万法大全\领域法表\domain-58.html">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -14253,7 +14253,7 @@
           <param name="Local" value="4 阵营和位面\PlH位面手册\5装备\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="4 阵营和位面\PlH位面手册\5装备\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -15233,7 +15233,7 @@
           <param name="Local" value="5 环境和社会\Sand沙暴之书\5装备\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="沙暴书防具">
+          <param name="Name" value="沙暴书盔甲">
           <param name="Local" value="5 环境和社会\Sand沙暴之书\5装备\沙暴书防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -16101,7 +16101,7 @@
           <param name="Local" value="6 种族书\RoS石之族裔\8装备\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="6 种族书\RoS石之族裔\8装备\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -19953,7 +19953,7 @@
           <param name="Local" value="9 世设\FR\UND幽暗地域\深土预言师.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="黑暗精灵审判者">
+          <param name="Name" value="卓尔审判者">
           <param name="Local" value="9 世设\FR\UND幽暗地域\黑暗精灵审判者.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -20021,7 +20021,7 @@
           <param name="Local" value="9 世设\FR\UND幽暗地域\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="9 世设\FR\UND幽暗地域\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -24097,7 +24097,7 @@
           <param name="Local" value="9 世设\其他世设\OA-L5R\麓燕战役设定集\角色\新专长\专长详述.html">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="9 世设\其他世设\OA-L5R\麓燕战役设定集\角色\麓燕的装备\防具.html">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">

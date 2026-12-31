@@ -94,7 +94,7 @@
                   <param name="ImageNumber" value="11">
                 </OBJECT>
 <LI><OBJECT type="text/sitemap">
-                  <param name="Name" value="防具 [RC]">
+                  <param name="Name" value="盔甲 [RC]">
                   <param name="Local" value="2 万物万法万律\RC万律大全\规则条目\盔甲.htm">
                   <param name="ImageNumber" value="11">
                 </OBJECT>
@@ -1842,11 +1842,11 @@
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\武器详述.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[PHB] 防具">
+          <param name="Name" value="[PHB] 盔甲">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[PHB] 防具描述">
+          <param name="Name" value="[PHB] 盔甲描述">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\7装备\防具详述.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -4456,7 +4456,7 @@
           <param name="Local" value="2 万物万法万律\SpC万法大全\领域法表\domain-57.html">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="万法大全 — 制造（Craft）">
+          <param name="Name" value="万法大全 — 制造/工艺（Craft）">
           <param name="Local" value="2 万物万法万律\SpC万法大全\领域法表\domain-58.html">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -14240,7 +14240,7 @@
           <param name="Local" value="4 阵营和位面\PlH位面手册\5装备\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="4 阵营和位面\PlH位面手册\5装备\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -15220,7 +15220,7 @@
           <param name="Local" value="5 环境和社会\Sand沙暴之书\5装备\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="沙暴书防具">
+          <param name="Name" value="沙暴书盔甲">
           <param name="Local" value="5 环境和社会\Sand沙暴之书\5装备\沙暴书防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -16088,7 +16088,7 @@
           <param name="Local" value="6 种族书\RoS石之族裔\8装备\武器.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="防具">
+          <param name="Name" value="盔甲">
           <param name="Local" value="6 种族书\RoS石之族裔\8装备\防具.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
