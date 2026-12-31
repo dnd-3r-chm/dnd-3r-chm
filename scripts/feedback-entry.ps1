@@ -1,4 +1,4 @@
-param(
+﻿param(
     [ValidateSet('inject', 'validate')]
     [string]$Mode = 'inject',
     [string]$RepoRoot = (Split-Path -Parent $PSScriptRoot),
@@ -21,6 +21,17 @@ function Get-TextEncoding([byte[]]$Bytes) {
     }
     if ($Bytes.Length -ge 2 -and $Bytes[0] -eq 254 -and $Bytes[1] -eq 255) {
         return [Text.UnicodeEncoding]::new($true, $true)
+    }
+    $headLen = [Math]::Min($Bytes.Length, 4096)
+    $headAscii = [Text.Encoding]::ASCII.GetString($Bytes, 0, $headLen)
+    if ($headAscii -match '(?i)charset\s*=\s*["'']?\s*utf-8\b') {
+        $strictUtf8 = [Text.UTF8Encoding]::new($false, $true)
+        try {
+            $null = $strictUtf8.GetString($Bytes)
+            return [Text.UTF8Encoding]::new($false)
+        } catch [Text.DecoderFallbackException] {
+            # Fall back to CP936 if bytes are not valid UTF-8
+        }
     }
     return $TextEncoding936
 }
