@@ -1754,7 +1754,7 @@
           <param name="Local" value="0 核心三宝书\PHB玩家手册\3职业\魔宠.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[PHB] 特殊座骑 (Special Mount)">
+          <param name="Name" value="[PHB] 特殊坐骑 (Special Mount)">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\3职业\圣武士坐骑.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -2722,7 +2722,7 @@
           <param name="Local" value="1 核心补充书籍\DMG2城主指南2\新物品\契约魔法物品.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[DMG2] 武器及盔甲模版">
+          <param name="Name" value="[DMG2] 武器及盔甲模板">
           <param name="Local" value="1 核心补充书籍\DMG2城主指南2\新物品\武器及盔甲模版.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -13860,7 +13860,7 @@
           <param name="Local" value="3 完美系列\CW完美战力\7扮演\战士组织.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="神祗与战士">
+          <param name="Name" value="神祇与战士">
           <param name="Local" value="3 完美系列\CW完美战力\5奇幻战争\神祗与战士.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">

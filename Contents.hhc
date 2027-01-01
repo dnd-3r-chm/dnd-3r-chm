@@ -2509,12 +2509,12 @@
             <param name="ImageNumber" value="11">
           </OBJECT>
           <LI><OBJECT type="text/sitemap">
-            <param name="Name" value="规则变化：每轮都掷先攻权">
+            <param name="Name" value="规则变化：每轮都掷先攻">
             <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\战斗\规则变化：每轮都掷先攻权.htm">
             <param name="ImageNumber" value="11">
           </OBJECT>
           <LI><OBJECT type="text/sitemap">
-            <param name="Name" value="规则变化：聪慧的座骑">
+            <param name="Name" value="规则变化：聪慧的坐骑">
             <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\战斗\规则变化：聪慧的座骑.htm">
             <param name="ImageNumber" value="11">
           </OBJECT>
@@ -8254,7 +8254,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="属性、先攻权、速度及防御">
+          <param name="Name" value="属性、先攻、速度及防御">
           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第五章：制作怪物\属性、先攻权、速度及防御-4.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -9341,7 +9341,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="武器及盔甲模版">
+          <param name="Name" value="武器及盔甲模板">
           <param name="Local" value="1 核心补充书籍\DMG2城主指南2\新物品\武器及盔甲模版.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -15273,7 +15273,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="神祗与战士">
+          <param name="Name" value="神祇与战士">
           <param name="Local" value="3 完美系列\CW完美战力\5奇幻战争\神祗与战士.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
