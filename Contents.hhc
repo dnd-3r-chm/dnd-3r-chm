@@ -274,7 +274,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[MM3] 战俑/机关人(中小型)">
+          <param name="Name" value="[MM3] 战俑(中小型)">
           <param name="Local" value="1 核心补充书籍\MM3怪物图鉴3\玩家可选\Warforged 机关人.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -559,7 +559,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[MM3] 战俑/机关人(大型)">
+          <param name="Name" value="[MM3] 战俑(大型)">
           <param name="Local" value="1 核心补充书籍\MM3怪物图鉴3\玩家可选\Warforged 机关人.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -2509,12 +2509,12 @@
             <param name="ImageNumber" value="11">
           </OBJECT>
           <LI><OBJECT type="text/sitemap">
-            <param name="Name" value="规则变化：每轮都掷先攻权">
+            <param name="Name" value="规则变化：每轮都掷先攻">
             <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\战斗\规则变化：每轮都掷先攻权.htm">
             <param name="ImageNumber" value="11">
           </OBJECT>
           <LI><OBJECT type="text/sitemap">
-            <param name="Name" value="规则变化：聪慧的座骑">
+            <param name="Name" value="规则变化：聪慧的坐骑">
             <param name="Local" value="0 核心三宝书\DMG城主指南\第二章\战斗\规则变化：聪慧的座骑.htm">
             <param name="ImageNumber" value="11">
           </OBJECT>
@@ -5123,7 +5123,7 @@
             </OBJECT>
             <UL>
               <LI><OBJECT type="text/sitemap">
-                <param name="Name" value="维克那法眼魔掌">
+                <param name="Name" value="维克纳法眼魔掌">
                 <param name="Local" value="0 核心三宝书\DMG城主指南\第七章\维克那法眼魔掌.htm">
                 <param name="ImageNumber" value="11">
               </OBJECT>
@@ -7065,7 +7065,7 @@
             <param name="ImageNumber" value="11">
           </OBJECT>
           <LI><OBJECT type="text/sitemap">
-            <param name="Name" value="吉斯洋基">
+            <param name="Name" value="吉斯洋基人">
             <param name="Local" value="0 核心三宝书\MM怪物图鉴\第一章：怪物\G\吉斯扬基.htm">
             <param name="ImageNumber" value="11">
           </OBJECT>
@@ -8254,7 +8254,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="属性、先攻权、速度及防御">
+          <param name="Name" value="属性、先攻、速度及防御">
           <param name="Local" value="0 核心三宝书\MM怪物图鉴\第五章：制作怪物\属性、先攻权、速度及防御-4.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -9341,7 +9341,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="武器及盔甲模版">
+          <param name="Name" value="武器及盔甲模板">
           <param name="Local" value="1 核心补充书籍\DMG2城主指南2\新物品\武器及盔甲模版.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -9881,7 +9881,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="机关人">
+          <param name="Name" value="战俑">
           <param name="Local" value="1 核心补充书籍\MM3怪物图鉴3\玩家可选\Warforged 机关人.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -10180,7 +10180,7 @@
           </OBJECT>
         </UL>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="提亚玛特的邪龙末裔">
+          <param name="Name" value="提亚马特的邪龙末裔">
           <param name="Local" value="1 核心补充书籍\MM4怪物图鉴4\怪物\提亚玛特的邪龙末裔\提亚玛特的邪龙末裔.htm">
           <param name="ImageNumber" value="3">
         </OBJECT>
@@ -10273,7 +10273,7 @@
             <param name="ImageNumber" value="11">
           </OBJECT>
           <LI><OBJECT type="text/sitemap">
-            <param name="Name" value="罗斯的毒刺">
+            <param name="Name" value="罗丝的毒刺">
             <param name="Local" value="1 核心补充书籍\MM4怪物图鉴4\怪物\精灵,卓尔\罗斯的毒刺.htm">
             <param name="ImageNumber" value="11">
           </OBJECT>
@@ -13975,7 +13975,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="维克那">
+          <param name="Name" value="维克纳">
           <param name="Local" value="3 完美系列\CD完美神力\灰鹰神祇\神祇详情\维克那.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -15273,7 +15273,7 @@
           <param name="ImageNumber" value="11">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="神祗与战士">
+          <param name="Name" value="神祇与战士">
           <param name="Local" value="3 完美系列\CW完美战力\5奇幻战争\神祗与战士.htm">
           <param name="ImageNumber" value="11">
         </OBJECT>
@@ -26526,7 +26526,7 @@
             </OBJECT>
             <UL>
               <LI><OBJECT type="text/sitemap">
-                <param name="Name" value="斯理克林人（螳螂人）">
+                <param name="Name" value="螳螂人">
                 <param name="Local" value="9 世设\FR\SS光辉南方\种族与地区\种族\斯理克林人(螳螂人).htm">
                 <param name="ImageNumber" value="11">
               </OBJECT>

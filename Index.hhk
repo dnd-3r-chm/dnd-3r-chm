@@ -1115,7 +1115,7 @@
           <param name="Local" value="1 核心补充书籍\MM3怪物图鉴3\玩家可选\Changeling 半变形怪.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="机关人">
+          <param name="Name" value="战俑">
           <param name="Local" value="1 核心补充书籍\MM3怪物图鉴3\玩家可选\Warforged 机关人.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -1755,7 +1755,7 @@
           <param name="Local" value="0 核心三宝书\PHB玩家手册\3职业\魔宠.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[PHB] 特殊座骑 (Special Mount)">
+          <param name="Name" value="[PHB] 特殊坐骑 (Special Mount)">
           <param name="Local" value="0 核心三宝书\PHB玩家手册\3职业\圣武士坐骑.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -2723,7 +2723,7 @@
           <param name="Local" value="1 核心补充书籍\DMG2城主指南2\新物品\契约魔法物品.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="[DMG2] 武器及盔甲模版">
+          <param name="Name" value="[DMG2] 武器及盔甲模板">
           <param name="Local" value="1 核心补充书籍\DMG2城主指南2\新物品\武器及盔甲模版.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -3347,7 +3347,7 @@
           <param name="Local" value="1 核心补充书籍\MM4怪物图鉴4\怪物\精灵,卓尔\罗丝宠儿.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="卓尔的毒刺">
+          <param name="Name" value="罗丝的毒刺">
           <param name="Local" value="1 核心补充书籍\MM4怪物图鉴4\怪物\精灵,卓尔\罗斯的毒刺.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -3355,7 +3355,7 @@
           <param name="Local" value="1 核心补充书籍\MM4怪物图鉴4\怪物\精灵,卓尔\卓尔女祭.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="提亚玛特的邪龙末裔">
+          <param name="Name" value="提亚马特的邪龙末裔">
           <param name="Local" value="1 核心补充书籍\MM4怪物图鉴4\怪物\提亚玛特的邪龙末裔\提亚玛特的邪龙末裔.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -5857,7 +5857,7 @@
           <param name="Local" value="2 万物万法万律\SpC万法大全\法术描述\C.html#spell-4034">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="奥克斯之攫 [SpC]">
+          <param name="Name" value="奥库斯之攫 [SpC]">
           <param name="Local" value="2 万物万法万律\SpC万法大全\法术描述\C.html#spell-4035">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -13873,7 +13873,7 @@
           <param name="Local" value="3 完美系列\CW完美战力\7扮演\战士组织.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="神祗与战士">
+          <param name="Name" value="神祇与战士">
           <param name="Local" value="3 完美系列\CW完美战力\5奇幻战争\神祗与战士.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
@@ -20497,7 +20497,7 @@
           <param name="Local" value="9 世设\FR\SS光辉南方\种族与地区\专长.htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
-          <param name="Name" value="斯理克林人(螳螂人)">
+          <param name="Name" value="螳螂人">
           <param name="Local" value="9 世设\FR\SS光辉南方\种族与地区\种族\斯理克林人(螳螂人).htm">
         </OBJECT>
         <LI><OBJECT type="text/sitemap">
